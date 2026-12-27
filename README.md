@@ -2,7 +2,7 @@
 
 14 casas de apuestas y casinos online con contrato de Coljuegos en Colombia, valorados por jugadores. Sin afiliación ni puestos pagados. Solo mayores de 18 años.
 
-**[Página web](https://rankup-webdev.github.io/gamblingballot-co/)** · **[Abrir la app](https://gamblingballot-co.pages.dev/)** · [Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841/juegosonline/)
+**[Página web](https://rankup-webdev.github.io/gamblingballot-co/)** · **[Abrir la app](https://gamblingballot-co.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Coljuegos](https://www.coljuegos.gov.co/publicaciones/301841/juegosonline/)
 
 > El juego es ocio de pago y a la larga gana el operador. Fija antes un límite, no intentes recuperar pérdidas y no pidas dinero para jugar. Solo mayores de 18 años. Si el juego deja de ser divertido, hay ayuda gratuita y confidencial: [Línea 106 (Ministerio de Salud)](https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx) (106)
 
