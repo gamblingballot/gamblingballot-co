@@ -28,6 +28,12 @@ En Colombia la autoexclusión se pide a cada operador, dentro de su plataforma. 
 
 La Línea 106 ofrece orientación gratuita en salud mental las 24 horas. No es una línea exclusiva sobre el juego, pero es un buen primer paso si sientes que estás perdiendo el control.
 
+## 14 marcas con licencia en el registro
+
+Betano · BetPlay · Betsson · Bext · bwin · Codere · Luckia · MrYoker · Rushbet · Sportium · Stake · Wplay · Yajuego · Zamba
+
+Fuente: Coljuegos, consultada el 27 de diciembre de 2026. El orden es alfabético y estar en la lista no es una recomendación.
+
 ## Cómo funciona la valoración de los jugadores
 
 La app reparte las marcas como una baraja y hace una sola pregunta sobre cada una: ¿la recomendarías? Desliza a la derecha para decir que sí, a la izquierda para decir que no y hacia abajo si nunca has jugado ahí. Las marcas que no conoces no cuentan, así que nadie tiene que adivinar. La página web muestra los diez primeros puestos en este momento, leídos directamente de la app.
